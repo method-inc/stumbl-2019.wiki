@@ -2,31 +2,42 @@
 
 ## January - Planning, Design, and Front-End Setup
 
-We will make decisions on tech stack and feature set.  These decisions will enable the design team to build low fidelity designs and establish a vision for the product.  They will also allow the development team to set up early iterations of environments and boilerplate, to build the foundation for developing the application.
+* We will make decisions on tech stack and feature set.  
+* These decisions will enable the design team to build low fidelity designs and establish a vision for the product.  They will also allow the development team to set up early iterations of environments and boilerplate, to build the foundation for developing the application.
 
 ## February - Higher Fidelity Design, Back-end Planning and Setup, First Component
 
-Design team will add fidelity to the designs and ultimately complete major design work by end of February.  Development team will build the first child components (menus/headers/footers).  Back-End environment (AWS/GCP/Heroku) for staging and production is set up and ready to serve.
+* Design team will add fidelity to the designs and ultimately complete major design work by end of February.  
+* Development team will build the first child components (menus/headers/footers).  
+* Back-End environment (AWS/GCP/Heroku) for staging and production is set up and ready to serve.
 
 ## March - Venue Detail View, Auth (FE+BE), Establish DSW Contacts for resources
 
-Development team will build the view for the basic details of a single venue.  Development team will build the authorization interface on both the front and back end.  Back-end auth could bleed over into next month.  Establish contacts at DSW to gather resources such as API creds for Sched, reps for venues, etc.
+* Development team will build the view for the basic details of a single venue.  
+* Development team will build the authorization interface on both the front and back end.  
+* Back-end auth could bleed over into next month.  
+* Establish contacts at DSW to gather resources such as API creds for Sched, reps for venues, etc.
 
 ## April - Admin area to edit venue details, Auth BE (continued), Pull data from Sched
 
-Development team will create the UI for venue reps to administer venue details and save them to our database.  Development of back end for auth will complete.  Front end will pull event/venue data from Sched using API information from DSW team.
+* Development team will create the UI for venue reps to administer venue details and save them to our database.  
+* Development of back end for auth will complete.  
+* Front end will pull event/venue data from Sched using API information from DSW team.
 
 ##  May - Map, Filtered/Sorted event displays
 
-Map displays real location data, clickable points, point markers are company logo.  View all events (sorted by time), and view events per venue in the venue detail view.
+* Map displays real location data, clickable points, point markers are company logo.  
+* View all events (sorted by time), and view events per venue in the venue detail view.
 
 ## June - Buffer month / Stretch features, Contact venues
 
-Allows for overflow, plan to use this month for adding any extra features we think of along the way.  Inform venues that they should begin getting materials together, establish contacts.
+* Allows for overflow, plan to use this month for adding any extra features we think of along the way.  
+* Inform venues that they should begin getting materials together, establish contacts.
 
 ## July - Dev Complete, QA Month
 
-Try to break stuff, and then fix it.  Get a couple venues trying out the application.
+* Try to break stuff, and then fix it.  
+* Get a couple venues trying out the application.
 
 ## August - Code Freeze, Get all venues using product
 
