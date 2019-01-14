@@ -10,6 +10,7 @@
 * Design team will add fidelity to the designs and ultimately complete major design work by end of February.  
 * Development team will build the first child components (menus/headers/footers).  
 * Back-End environment (AWS/GCP/Heroku) for staging and production is set up and ready to serve.
+* CI/CD Setup
 
 ## March - Venue Detail View, Auth (FE+BE), Establish DSW Contacts for resources
 
