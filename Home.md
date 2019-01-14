@@ -29,7 +29,7 @@ To build strong relationships with each other by working together to learn new t
 
 ## Issue Tracking
 
-We use Github Project Boards to track our tasks.  We will develop and groom these work items as a team each meeting.
+We use [Github Project Boards](https://github.com/Skookum/stumbl-2019/projects) to track our tasks.  We will develop and groom these work items as a team each meeting.
 
 -----
 
