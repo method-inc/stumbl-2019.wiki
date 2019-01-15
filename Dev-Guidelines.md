@@ -2,6 +2,7 @@
 
 - Front-End
   - Vue.js
+  - Typescript
   - `DECIDE:` CSS Preprocessor [CSS, LESS, SCSS, Sass, Stylus]
   - `DECIDE:` Testing Framework [Jest, Mocha]
 - Back-End
