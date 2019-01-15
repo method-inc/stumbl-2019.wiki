@@ -1,4 +1,4 @@
->The "Phases of Development" allow us to forecast development at a high level and set expectations of delivery.  Descriptions detail the expected delivery at the end of each phase.
+>The "Phases of Production" allow us to forecast production at a high level and set expectations of delivery.  Descriptions detail the expected delivery at the end of each phase.
 
 ## January - Planning, Low-Fi Design, and Front-End Setup
 
