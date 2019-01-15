@@ -2,16 +2,16 @@
 
 - Front-End
   - Vue.js
-  - DECIDE: CSS Preprocessor [CSS, LESS, SCSS, Sass, Stylus]
-  - DECIDE: Testing Framework [Jest, Mocha]
+  - `DECIDE:` CSS Preprocessor [CSS, LESS, SCSS, Sass, Stylus]
+  - `DECIDE:` Testing Framework [Jest, Mocha]
 - Back-End
   - Go
-  - DECIDE: [GraphQL, GRPC, JSONApi]
+  - `DECIDE:` [GraphQL, GRPC, JSONApi]
 
 ## Environments
 
 - Mobile First
-- DECIDE: Browsers [All, Chrome, Safari, Firefox]
+- `DECIDE:` Browsers [All, Chrome, Safari, Firefox]
 
 ## Branching Strategy - Git Flow
 
