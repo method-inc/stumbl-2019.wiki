@@ -8,11 +8,15 @@ Welcome to the Stumbl-2019 wiki!
 
 Stumble Front End application built in Vue.js by Skookum Denver.
 
-## Purpose
+## Mission
 
-Stumbl is a simple SPA to be used by attendees of [Denver Startup Week](https://www.denverstartupweek.org/) to improve information discovery, increase attendee engagement, and increase visibility for sponsors.  Stumbl will allow users to view venue and session information.  It will also allow venues to manage the information presented to users about their business, giving them further control over their image.
+Stumbl is a simple Progressive Single Page Web Application to be used by attendees of [Denver Startup Week](https://www.denverstartupweek.org/) to improve information discovery, increase attendee engagement, and increase visibility for sponsors.  Stumbl will allow users to view venue and session information.  It will also allow venues to manage the information presented to users about their business, giving them further control over their image.
 
 [2017 Version](https://stmbl.herokuapp.com)
+
+## Intention
+
+To build strong relationships with each other by working together to learn new technologies and methods of software project development, expand our technical knowledge, and ultimately deliver a product to real users with the intention of maximizing their engagement with Denver Startup Week.
 
 ## Team Objectives
 
@@ -23,11 +27,13 @@ Stumbl is a simple SPA to be used by attendees of [Denver Startup Week](https://
 * 👯‍ Work together with **every member** of the team at some point
 * 🎉 **Celebrate each other's successes, and have fun!**
 
-## Intention
+## Working Values
 
-To build strong relationships with each other by working together to learn new technologies and methods of software project development, expand our technical knowledge, and ultimately deliver a product to real users with the intention of maximizing their engagement with Denver Startup Week.
+* 🗣 **Overcommunicate** - This project will present unique challenges as it is not our primary responsibility as Skookum employees.  We need to communicate heavily to compensate, so we can catch problems early.
+* 🤝 **Team Ownership** - We succeed as a team, and we fail as a team.  As long as everyone is doing their best to succeed, no point of failure can be blamed on a single person.  Failure should be celebrated and learned from.
+* 🙌 **Hands in the Air** - This is new technology for every member of the team, so if you run into trouble, raise your hand and work together with someone to resolve it.  Always ask for help, early and often.
 
-## Issue Tracking
+## Task Management
 
 We use [Github Project Boards](https://github.com/Skookum/stumbl-2019/projects) to track our tasks.  We will develop and groom these work items as a team each meeting.
 
@@ -57,18 +63,10 @@ We use [Github Project Boards](https://github.com/Skookum/stumbl-2019/projects) 
 
 We'll utilize [Git Flow](https://danielkummer.github.io/git-flow-cheatsheet/), which keeps branches organized with the following 5 branches/prefixes:
 
-* master
-* develop
-* release/
-* feature/
-* hotfix/
+* `master` <- (releases get pushed here)
+* `develop` <- (feature branches get pushed here)
+* `release/*`
+* `feature/*` <- (most work is here)
+* `hotfix/*` <- (production bugfixes)
 
 In short, most work will be on a `feature/` branch, which comes off of `develop`.  For example, `feature/11-custom-map-points`, where `11` indicates the issue number, followed by a short description.
-
-# Major Tasks
-
-* Components List
-* Designs
-* Set up Github Project Tracker
-* Set up deployment environments for front and back end
-* Find out who to talk to about deploying to stumbl.skookum.com 
