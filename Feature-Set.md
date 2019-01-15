@@ -1,0 +1,47 @@
+# Feature Set
+
+>IMPORTANT: *_Not yet approved by team_*.  This structure is also subject to change based on the work of the design team, as they ultimately have ownership of the user experience.
+
+Please feel free to adjust the structure as necessary to provide the best user experience, this should just be used as a guideline 
+
+✅ Mobile First
+
+✅ Fun animations / microinteractions
+
+- Landing
+    - Map
+        - Map points are replaced with mini logo of each business
+        - Map points are clickable to show Venue Detail
+    - Menus / Buttons
+        - Login (don't know if we even need this really... decide in 1/18 meeting if we want users for gameifying visits)
+        - About Stumbl
+        - About Skookum
+        - DSW website
+        - Feedback
+- Venue Detail
+    - Logo
+    - Image
+    - Address (w/ link to google maps directions)
+    - Venue/company Description
+    - Special instructions for Entry
+    - Anything they're providing (food, drinks, VR games, etc)
+    - Sched API upcoming events, each link out to the sched page for that event
+    - Venue/company website + social
+    - Walking time from current location
+- Venues / Companies list
+    - For Each:
+        - Image, Logo, Name (text)
+        - Clicking links to venue detail
+- All Sessions list
+    - Pulls all sessions for that day from Sched, regardless of venue
+- Admin
+    - Login
+    - Editing venue information
+        - Venue title (must match Sched, so not editable)
+        - Address
+        - Logo (svg or png ideally)
+        - Marketing/Banner Image
+        - Company information / description / marketing
+        - Website
+        - Social media
+        - Any other relevant info
