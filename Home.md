@@ -54,19 +54,3 @@ We use [Github Project Boards](https://github.com/Skookum/stumbl-2019/projects) 
   * Project boilerplate set up
   * Feature set decided
   * Wireframes under-way
-
------ 
-
-# Development
-
-## Branching Strategy: Git Flow
-
-We'll utilize [Git Flow](https://danielkummer.github.io/git-flow-cheatsheet/), which keeps branches organized with the following 5 branches/prefixes:
-
-* `master` <- (releases get pushed here)
-* `develop` <- (feature branches get pushed here)
-* `release/*`
-* `feature/*` <- (most work is here)
-* `hotfix/*` <- (production bugfixes)
-
-In short, most work will be on a `feature/` branch, which comes off of `develop`.  For example, `feature/11-custom-map-points`, where `11` indicates the issue number, followed by a short description.
