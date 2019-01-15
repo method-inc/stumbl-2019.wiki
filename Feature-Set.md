@@ -1,8 +1,19 @@
 # Feature Set
 
->IMPORTANT: *_Not yet approved by team_*.  This structure is also subject to change based on the work of the design team, as they ultimately have ownership of the user experience.
+>IMPORTANT: **_Not yet approved by team_**.  This list is just meant to be a list of features, not an outline of ux.
 
-Please feel free to adjust the structure as necessary to provide the best user experience, this should just be used as a guideline 
+## Approvals (Check your box if you approve!)
+- [ ] Andy
+- [ ] Ben
+- [ ] Carter
+- [ ] Chris
+- [ ] Chuck
+- [ ] Danny
+- [ ] Lye
+- [x] Paul
+- [ ] Tracy
+
+Design team: Please feel free to adjust the structure as necessary to provide the best user experience, this should just be used as a guideline 
 
 ✅ Mobile First
 
