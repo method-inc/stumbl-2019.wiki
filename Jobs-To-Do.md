@@ -10,6 +10,7 @@ This page will be a running list of all to-dos to make the jobs-to-be-done trans
 - [ ] Assign ownership for tasks within each Phase of Production
 - [ ] Set up deployment environments for front end
 - [ ] Set up deployment environments for back end
+- [ ] Create typescript loader in webpack config
 - [ ] Figure out how to deploy to stumbl.skookum.com (probably talk to Mark Flowers)
 
 - [ ] Set up Github Project for February
