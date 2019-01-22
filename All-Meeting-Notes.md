@@ -11,3 +11,10 @@
   - **Ideal delivery** - What's a "full product"?
   - **Stretch delivery** - What would we add if we finish early?
 - :40-3:00 - Choose February owners
+
+**Notes**
+
+- Reviewed Wiki and Phases of Production
+- Prioritized Features into Core (C), Full Product (F), and Stretch (S)
+  - Probably need to adjust phases of delivery to accommodate
+- Chose Points of Contact (POC) for upcoming work (See Phases of Production to see who's assigned)
