@@ -37,6 +37,10 @@ To build strong relationships with each other by working together to learn new t
 
 We use [Github Project Boards](https://github.com/Skookum/stumbl-2019/projects) to track our tasks.  We will develop and groom these work items as a team each meeting.
 
+### Owning a Task
+
+If you become an owner of a task or phase of production, this does not mean that you need to do _all_ of the work by yourself.  As owner, it is up to you to choose how work gets completed, and delegating work is entirely acceptable.  Overcommunicate and keep your team accountable, and raise a flag early if things aren't going as expected.
+
 -----
 
 ## Important Dates
