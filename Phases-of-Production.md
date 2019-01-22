@@ -5,7 +5,16 @@
 * We will make decisions on tech stack and feature set.  
 * These decisions will enable the design team to build low fidelity designs and establish a vision for the product.  They will also allow the development team to set up early iterations of environments and boilerplate, to build the foundation for developing the application.
 
+- Lo-fi Design - LBD (design team)
+- Front-End Setup - Paul
+
 ## February - High-Fi Design, Back-end Planning and Setup, First Component
+
+POCs
+- Front End Setup (ts, css, testing framework) - Jacob, Andy
+- Back End Setup (environments, first server) - Paul
+- First Front End Component - Jacob, Andy
+- Hi-Fi Design - Lye
 
 * Design team will add fidelity to the designs and ultimately complete major design work by end of February.  
 * Development team will build the first child components (menus/headers/footers).  
