@@ -19,16 +19,16 @@ Design team: Please feel free to adjust the structure as necessary to provide th
 
 ✅ Fun animations / microinteractions
 
-- Landing
-    - Map
-        - Map points are replaced with mini logo of each business
-        - Map points are clickable to show Venue Detail
-    - Menus / Buttons
-        - Login (don't know if we even need this really... decide in 1/18 meeting if we want users for gameifying visits)
-        - About Stumbl
-        - About Skookum
-        - DSW website
-        - Feedback
+
+  - Map
+      - Map points are replaced with mini logo of each business
+      - Map points are clickable to show Venue Detail
+  - Nav Menus / Buttons
+      - Attendee Login (don't know if we even need this really... decide in 1/18 meeting if we want users for gameifying visits)
+      - About Stumbl
+      - About Skookum
+      - DSW website
+      - Feedback
 - Venue Detail
     - Logo
     - Image
