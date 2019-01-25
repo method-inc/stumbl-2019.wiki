@@ -1,17 +1,7 @@
 # Feature Set
 
->IMPORTANT: **_Not yet approved by team_**.  This list is just meant to be a list of features, not an outline of ux.
+>IMPORTANT: This list is just meant to be a list of features, not an outline of UX.
 
-## Approvals (Check your box if you approve!)
-- [x] Andy
-- [x] Ben
-- [ ] Carter
-- [ ] Chris
-- [ ] Chuck
-- [x] Danny
-- [x] Lye
-- [x] Paul
-- [ ] Tracy
 
 Design team: Please feel free to adjust the structure as necessary to provide the best user experience, this should just be used as a guideline 
 
