@@ -21,7 +21,7 @@ Design team: Please feel free to adjust the structure as necessary to provide th
     - (S) Filter locations by which have upcoming event
     - (S) Filter locations by categories
 - (C) Nav Menus / Buttons
-  - (OUT) Attendee Login (don't know if we even need this really... decide in 1/18 meeting if we want users for gameifying visits)
+  - (OUT) Attendee Login (don't know if we even need this really... decide in 1/18 meeting if we want users for gameifying visits [decided NO])
   - About Stumbl
   - About Skookum
   - DSW website
