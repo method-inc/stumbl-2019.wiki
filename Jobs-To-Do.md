@@ -3,13 +3,13 @@ This page will be a running list of all to-dos to make the jobs-to-be-done trans
 **January**
 
 - [x] Set up Github Project Tracker for January - [done](https://github.com/Skookum/stumbl-2019/projects)
-- [ ] Decide on Feature Set
-- [ ] Discuss feature set with design team
+- [x] Decide on Feature Set
+- [x] Discuss feature set with design team
 - [ ] Create low fidelity designs
-- [ ] Prioritize feature development based on dependencies / necessary order of completion
-- [ ] Plan Phases of Production
-- [ ] Review Phases of Production with team, especially addressing technical requirements
-- [ ] Assign ownership for tasks within each Phase of Production
+- [x] Prioritize feature development based on dependencies / necessary order of completion
+- [x] Plan Phases of Production
+- [x] Review Phases of Production with team, especially addressing technical requirements
+- [x] Assign ownership for tasks within each Phase of Production
 - [ ] Set up deployment environments for front end
 - [ ] Create typescript loader in webpack config
 
