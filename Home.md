@@ -45,12 +45,15 @@ If you become an owner of a task or phase of production, this does not mean that
 
 ## Important Dates
 
-* ⌨️ **June-ish**: Vue 3.x released
+- ⌨️ **June-ish**: Vue 3.x released
   * *Class based components, built-in ts support*
-* ✅ **July 15th**: QA Ready
-  * *Reach out to a couple DSW Venues to get them to use Stumbl*
-* 🚀 **August 16th**: Development completed, critical bug squashing only
-* 🎉 **September 16th**: Denver Startup Week Begins
+- 🗣 **End of June:** Call for Company Applications @DSW
+- ✅ **July 15th**: QA Ready
+  - *Reach out to a couple DSW Venues to get them to use Stumbl*
+- 📅 **End of July:** Deadline for companies to apply
+- 🚀 **August 16th**: Development completed, critical bug squashing only
+- 🎉 **Mid Augest**: Public Announcement of Crawl / Companies @DSW
+- 🎉 **September 16th**: Denver Startup Week Begins
 
 **Sales Meetings with DSW Stakeholders**, and milestones to reach by each
 
