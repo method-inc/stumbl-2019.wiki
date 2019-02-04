@@ -1,6 +1,6 @@
 > `Top > Bottom` : `Recent > Oldest`
 
-# February 5
+# February 5 - All Team
 
 Agenda 
 
@@ -44,7 +44,7 @@ Let users know that they should go to basecamp to check in and get started. Don'
 
 - Mobile first! Consider how this scales up, though.
 
-# January 22
+# January 22 - All Team
 
 **Let's start development!**
 
