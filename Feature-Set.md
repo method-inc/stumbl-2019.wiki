@@ -54,3 +54,23 @@ Design team: Please feel free to adjust the structure as necessary to provide th
         - Website
         - Social media
         - Any other relevant info
+
+------
+
+## Requests from DSW (not final)
+
+>Resulting from meeting with DSW stakeholders 1/25.  Documenting for later reference should we decide to move forward with that partnership
+
+Dump of features from meeting with DSW. To be added to the wiki.
+
+- **Registration**: Is it possible to integrate with DSW registration system? i.e. have users sign in with their DSW username/password? (All DSW participants *must* have registered with DSW) (this is probably a no?)
+
+- **Check in requirements**? Simple geolocation check-in? post a selfie? (<--security/privacy concern) QR Codes? 
+
+- **Job postings** for participating companies. Possibly job postings ONLY for Sponsoring Companies. (<---data modeling implications)
+
+- **Multiple events**! Big one, and this is likely to be a real requirement. Be able to support multiple events. Most likely Tuesday and Thursday.
+
+    Implications:
+    - Don't show the event before it is time
+    - Will the Tuesday event _continue_ on Thursday? i.e. the user continues to collect checkins for a grand total of `tuesday + thursday` number of checkins? Or are they discreet, unrelated events
