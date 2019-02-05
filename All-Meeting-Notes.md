@@ -48,7 +48,10 @@ Retro
     - Just use branch naming, and then merge dev into master at stable release points
   - Decisions should be tracked in github Issues
     - Create a decisions manifest - wiki
-  - Github discussion notifications on issues sucks - Paul figure out a solution here# January 30 - UX Meeting
+  - Github discussion notifications on issues sucks - Paul figure out a solution here
+
+
+# January 30 - UX Meeting
 
 **Notes and Discussion Items**
 
