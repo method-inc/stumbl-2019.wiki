@@ -1,5 +1,18 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# February 11 - Design
+
+- Questions
+  - How are people going to get here?
+  - When will users get context into what it's for? Before visit or on first visit?
+- Will we allow users to build their personal schedule / Crawl?
+  - Would this require user accounts? Probably.
+- Where will this live?
+  - Seems like the best spot would be within the main DSW site, but how would that work?
+- Do we gamify with a raffle or contest?
+- Do attendees sign in to something on the DSW website, and if so should we piggy back on that?
+- How many sign ins do attendees and venue admins have?
+
 # February 5 - All Team
 
 - Chuck - Apiary
