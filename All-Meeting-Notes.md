@@ -10,6 +10,7 @@ Agenda
   - Decision Manifest
   - Design Progress
   - Recent code pushes
+  - Outstanding issues
 - Delegate Jobs To Do
 
 
