@@ -2,16 +2,26 @@
 
 # February 15 - All Team
 
-Agenda
-- New time for meeting - Friday afternoons aren't great for a few reasons
-- Wireframe review
-  - Identify shell components to begin front-end work
-- SOD - State of Development
-  - Decision Manifest
-  - Design Progress
-  - Recent code pushes
-  - Outstanding issues
-- Delegate Jobs To Do
+Notes
+- `DECISION:` New meeting time 1pm Wednesday - better for building momentum and separates the overlap with Team Mercury
+- [First Wireframes](https://whimsical.co/13z8UXDLZKfX7eHTabY5L2)
+  - These are high level to give front-end a direction.  Development should not aim for pixel-for-pixel as these designs WILL change
+  - Vague components
+    - Nav bar w hamburger menu
+    - Venues tab, events tab
+    - Map
+    - List (venues, events)
+    - Venue detail, event detail
+- NOTE: Denver Startup Week has a Startup CRAWL within it.  Is our app for crawl or for week?
+  - CRAWL
+  - Idea: Social media sharing, whatever company has most photo uploads with #somehashtag wins, this should nudge the companies to incentivize the visitors to upload (swag, etc)
+    - We can pull insta pics into the app
+- SOD
+  - Ask Chuck for his progress on back end
+- Jobs To Do
+  - _NOTE: This week is thin on responsibilities.  These items are not immediate._
+  - Set up front-end containers based on wireframes
+  - Get Chuck's back-end repo integrated
 
 
 # February 11 - Design
