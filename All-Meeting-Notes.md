@@ -1,5 +1,18 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# February 15 - All Team
+
+Agenda
+- New time for meeting - Friday afternoons aren't great for a few reasons
+- Wireframe review
+  - Identify shell components to begin front-end work
+- SOD - State of Development
+  - Decision Manifest
+  - Design Progress
+  - Recent code pushes
+- Delegate Jobs To Do
+
+
 # February 11 - Design
 
 - Questions
