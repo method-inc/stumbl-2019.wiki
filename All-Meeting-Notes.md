@@ -1,5 +1,22 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# February 20 - All Team
+
+- `IMPORTANT` - Next meeting (March 6) will include DSW team!  Prepare questions!
+- Re-Deciding feature set for CRAWL
+  - No need for Sched API Integration
+  - Need user accounts
+  - Need admin portal for venues
+  - Geofencing for locations (require user location services)
+  - Keep record of locations visited
+  - Instagram integration to see live photos of venues and encourage engagement (swag if you tag #companyDSW)
+- Design team working on low-fi designs
+  - WHY: When this is delivered, the dev team can build low-fi components!  Design and dev can then work in parallel
+- Friday 2/22, Chuck leading beginning of API development
+- Reviewing completed work
+  - Andy added [Heroku deployment](https://stumbl2019.herokuapp.com/)
+  - Jacob added Docker
+
 # February 15 - All Team
 
 Notes
