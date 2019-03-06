@@ -22,15 +22,21 @@ Owners
 - First Front End Component - Jacob, Andy
 - Hi-Fi Design - Lye
 
+Retro 
+- Required redesign to align with DSW needs (just the crawl event, not the whole DSW)
+- FE Setup, CI/CD, and Heroku Deployment completed
+
 ## March - Venue Detail View, Auth (FE+BE), Establish DSW Contacts for resources
 
-* Development team will build the view for the basic details of a single venue.  
-* Development team will build the authorization interface on both the front and back end.  
+* Development team will create low-fi Header component
+* Development team will create low-fi Map component
 * Back-end auth could bleed over into next month.  
 * Establish contacts at DSW to gather resources such as API creds for Sched, reps for venues, etc.
 
-## April - Admin area to edit venue details, Auth BE (continued), Pull data from Sched
+## April - Admin area to edit venue details, Auth BE (continued)
 
+* Development team will build the view for the basic details of a single venue.  
+* Development team will build the authorization interface on both the front and back end.  
 * Development team will create the UI for venue reps to administer venue details and save them to our database.  
 * Development of back end for auth will complete.  
 * Front end will pull event/venue data from Sched using API information from DSW team.
