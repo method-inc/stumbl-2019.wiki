@@ -1,5 +1,39 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# March 6 - All Team
+
+- DSW Folks did not attend
+- Ben made great progress on Low-Fi designs
+  - Focuses on Venues Visited and Venues Remaining
+  - Still needs: 
+    - Reward/Congrats msgs
+    - Milestones for # of visits
+    - Accounts
+    - Caching data
+  - We only really need their email once they hit a certain number of locations
+- `NOTE:` - We should ask if there are special events (band at 7pm, talk at 6:30pm, etc)
+- `DECIDE` - If DSW decides this is a two-day event, do we persist the location data, or start the count over on the second day?
+- Go Repo
+  - Chuck is playing with the logistics of a monorepo
+  - Wants to prevent unnecessary builds by detecting which end (front/back) a commit is changing, so we only kick off a build and deploy on that end
+  - Still playing with it
+- `Still need` Landing page for a desktop site
+
+Jobs to Do
+
+- Begin lo-fi components
+  - `IMPORTANT`: Make sure to link up with other devs before starting to develop the layout of the page
+  - Tabs - `OWNER`: Jacob
+  - Header - `OWNER`: Andy
+  - Map placeholder - `OWNER`: Paul
+  - Venue List placeholder - `OWNER`: Chris
+  - Drop color palette into SCSS variables
+- Design
+  - Venue Detail
+  - Signup
+  - Landing page for desktop
+
+
 # February 20 - All Team
 
 - `IMPORTANT` - Next meeting (March 6) will include DSW team!  Prepare questions!
