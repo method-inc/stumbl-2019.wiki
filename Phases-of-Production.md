@@ -9,7 +9,7 @@ Owners
 - Lo-fi Design - LBD (design team)
 - Front-End Setup - Paul
 
-## February - High-Fi Design, Back-end Planning and Setup, First Component
+## February - Back-end Planning and Setup, First Component
 
 * Design team will add fidelity to the designs and ultimately complete major design work by end of February.  
 * Development team will build the first child components (menus/headers/footers).  
@@ -26,25 +26,27 @@ Retro
 - Required redesign to align with DSW needs (just the crawl event, not the whole DSW)
 - FE Setup, CI/CD, and Heroku Deployment completed
 
-## March - Venue Detail View, Auth (FE+BE), Establish DSW Contacts for resources
+## March - Low-Fi Design, Low-Fi layout components, Auth (FE+BE), Establish DSW Contacts for resources
 
 * Development team will create low-fi Header component
-* Development team will create low-fi Map component
+* Development team will create low-fi Tabs component
+* Development team will create low-fi Map component (placeholder)
+* Development team will create low-fi Venue List component (placeholder)
 * Back-end auth could bleed over into next month.  
-* Establish contacts at DSW to gather resources such as API creds for Sched, reps for venues, etc.
+* Establish contacts at DSW to gather resources such as reps for venues, etc.
 
-## April - Admin area to edit venue details, Auth BE (continued)
+## April - High-Fi design, Admin area to edit venue details, Auth BE (continued), Higher-Fi components
 
 * Development team will build the view for the basic details of a single venue.  
 * Development team will build the authorization interface on both the front and back end.  
 * Development team will create the UI for venue reps to administer venue details and save them to our database.  
 * Development of back end for auth will complete.  
-* Front end will pull event/venue data from Sched using API information from DSW team.
 
-##  May - Map, Filtered/Sorted event displays
+##  May - Map, Geofencing
 
-* Map displays real location data, clickable points, point markers are company logo.  
-* View all events (sorted by time), and view events per venue in the venue detail view.
+* Map displays real location data, clickable points, point markers.  
+* View Remaining venues, view Visited venues
+* Use geofencing to detect if a user is at a venue
 
 ## June - Buffer month / Stretch features, Contact venues
 
