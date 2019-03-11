@@ -5,17 +5,22 @@ This page will be a running list of all to-dos to make the jobs-to-be-done trans
 - [x] Set up Github Project Tracker for January - [done](https://github.com/Skookum/stumbl-2019/projects)
 - [x] Decide on Feature Set
 - [x] Discuss feature set with design team
-- [ ] Create low fidelity designs
+- [x] Create low fidelity designs
 - [x] Prioritize feature development based on dependencies / necessary order of completion
 - [x] Plan Phases of Production
 - [x] Review Phases of Production with team, especially addressing technical requirements
 - [x] Assign ownership for tasks within each Phase of Production
-- [ ] Set up deployment environments for front end
-- [ ] Create typescript loader in webpack config
+- [x] Set up deployment environments for front end
+- [x] Create typescript loader in webpack config
 
 **February**
 
-- [ ] Set up Github Project for February
-- [ ] Set up deployment environments for back end
+- [x] Set up Github Project for February
+- [x] Set up deployment environments for back end
 - [ ] Figure out how to deploy to stumbl.skookum.com (probably talk to Mark Flowers)
-- [ ] 
+
+**March**
+
+- [ ] Finish out Low-Fidelity Designs
+- [ ] Create Low-Fi Header Component
+- [ ] Create Low-Fi Tabs Component
