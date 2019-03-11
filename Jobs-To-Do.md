@@ -24,3 +24,8 @@ This page will be a running list of all to-dos to make the jobs-to-be-done trans
 - [ ] Finish out Low-Fidelity Designs
 - [ ] Create Low-Fi Header Component
 - [ ] Create Low-Fi Tabs Component
+- [ ] Create Map (Placeholder) Component
+- [ ] Create Venue List (Placeholder) Component
+- [ ] Assemble components into appropriate layout
+- [ ] Create shared SCSS vars for DSW color palette
+- [ ] Begin Higher fidelity designs
