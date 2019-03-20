@@ -1,5 +1,22 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# March 20 - All Team
+
+- Design updates (Kyle, Ben)
+  - Starting to play with some visual directions
+  - Components we build now should not be opinionated at all on the design side - just make em work, clean up later
+- Dev Update (Jacob, Andy, Paul, Chris)
+  - ❗️ Jacob - No progress on tabs - blocker: client work
+  - ✅ Andy - Header, burger menu merged in - completed
+  - 🔄 Paul - Map, finishing up unit tests - blocker: webgl in unit tests
+  - ❗️ Chris - No progress on Venue list placeholder - blocker: client work
+- Jobs To Do
+  - Tabs - Jacob
+  - Venue List - Chris
+  - Layout
+  - SCSS variables
+
+
 # March 6 - All Team
 
 - DSW Folks did not attend
