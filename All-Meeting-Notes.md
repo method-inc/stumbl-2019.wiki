@@ -1,5 +1,18 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# April 3 - All Team
+
+- No code progress
+- Design - Ben created artboards for each screen we'll need, allowing anyone to pick one up and design them
+- Jacob RIP? :(
+- Tracy wants to pick up the back end stories.  Work with Chuck on his progress
+
+Jobs TODO:
+
+- Venue list placeholder - Chris
+- Map - Paul
+- Tabs - Andy (hold until tab design decisions are made, POC Ben)
+
 # March 20 - All Team
 
 - Design updates (Kyle, Ben)
