@@ -1,5 +1,18 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# April 16 - Dev
+
+>Chuck is moving so back end can't be in Go as he can't mentor its development as effectively.
+
+Back End Contingency Plan
+- Chuck is moving so he can’t teach Go and BE dev at the same time reasonably
+- Contingency plan: Rails
+- Everyone has been given access to Rails repo for stuff we’ll need
+- Postgres
+- BCrypt
+- Chuck will doc out APIs with user stories and acceptance criteria
+
+
 # April 3 - All Team
 
 - No code progress
