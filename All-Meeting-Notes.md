@@ -1,5 +1,34 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# April 17 - All Team
+
+- Design - Ben
+  - Should be able to start dev work from these designs
+  - Starting a project, so need to have someone else own design
+  - Components Ready to build:
+    - Landing
+    - Map + Locations List + Banners
+    - "You're at" check in modal
+    - Venue Detail + You checked in here banner
+    - Rewards menu slideout
+    - About the App slideout
+  - What's left to Design
+    - Collect location + email UIs
+    - You just unlocked a reward! UI
+- Who's taking what
+  - Header - Andy
+  - Info page - Andy
+  - Venue List - Jacob
+  - Owning Design - Ben
+- Prioritizing
+  1. Venue list
+  2. Venue Detail
+  3. Map
+  4. Geofencing
+  5. Map with locations
+  6. Saving to database
+
+
 # April 16 - Dev
 
 Back End Contingency Plan
