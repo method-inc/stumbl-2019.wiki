@@ -2,8 +2,6 @@
 
 # April 16 - Dev
 
->Chuck is moving so back end can't be in Go as he can't mentor its development as effectively.
-
 Back End Contingency Plan
 - Chuck is moving so he can’t teach Go and BE dev at the same time reasonably
 - Contingency plan: Rails
