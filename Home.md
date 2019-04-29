@@ -1,6 +1,7 @@
 Welcome to the Stumbl-2019 wiki!
 
 ## Links
+- [🎨Designs](https://www.figma.com/file/SODvCflE383HZfaiLemsHIXZ/2019-DSW-Startup-Crawl?node-id=172%3A244)
 - [DSW Stumble 2017](https://stmbl.herokuapp.com/)
 - [Denver Startup Week](https://www.denverstartupweek.org/)
 
