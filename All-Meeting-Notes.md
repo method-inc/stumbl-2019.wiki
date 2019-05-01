@@ -1,5 +1,30 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# May 1 - All Team
+
+- Lots of Dev! first phases of...
+  - Header complete - Andy
+  - About complete - Andy
+  - Map placed - Paul
+  - Venue list - Andy
+  - Rewards placeholder - Andy
+  - Venue api - Chuck/Tracy
+- No updates on design but the whole foundation of the app is complete
+- Prizes?
+  - Lets make prizes just progressive additional entries into a contest
+
+ToDo:
+- Venue Detail view - Andy
+- Mapbox mobile location, use location in a component - Paul
+- Geofencing - Jacob
+  - Record a Venue's Geocoordinates to db - Tracy + Jacob
+  - Detect whether we are in a fence - Jacob
+- Back end - CRUD Venues - Tracy
+- Back End - Create user, set/reset password - Tracy
+- Back End - What venues each user has visited - Tracy
+
+***
+
 # April 17 - All Team
 
 - Design - Ben
@@ -29,6 +54,8 @@
   6. Saving to database
 
 
+***
+
 # April 16 - Dev
 
 Back End Contingency Plan
@@ -39,6 +66,8 @@ Back End Contingency Plan
 - BCrypt
 - Chuck will doc out APIs with user stories and acceptance criteria
 
+
+***
 
 # April 3 - All Team
 
@@ -52,6 +81,8 @@ Jobs TODO:
 - Venue list placeholder - Chris
 - Map - Paul
 - Tabs - Andy (hold until tab design decisions are made, POC Ben)
+
+***
 
 # March 20 - All Team
 
@@ -69,6 +100,8 @@ Jobs TODO:
   - Layout
   - SCSS variables
 
+
+***
 
 # March 6 - All Team
 
@@ -104,6 +137,8 @@ Jobs to Do
   - Landing page for desktop
 
 
+***
+
 # February 20 - All Team
 
 - `IMPORTANT` - Next meeting (March 6) will include DSW team!  Prepare questions!
@@ -120,6 +155,8 @@ Jobs to Do
 - Reviewing completed work
   - Andy added [Heroku deployment](https://stumbl2019.herokuapp.com/)
   - Jacob added Docker
+
+***
 
 # February 15 - All Team
 
@@ -145,6 +182,8 @@ Notes
   - Get Chuck's back-end repo integrated
 
 
+***
+
 # February 11 - Design
 
 - Questions
@@ -163,6 +202,8 @@ Venue info
   - Name
   - Distance?
 
+
+***
 
 # February 5 - All Team
 
@@ -215,6 +256,8 @@ Retro
   - Github discussion notifications on issues sucks - Paul figure out a solution here
 
 
+***
+
 # January 30 - UX Meeting
 
 **Notes and Discussion Items**
@@ -248,6 +291,8 @@ Let users know that they should go to basecamp to check in and get started. Don'
   1. _We can work around this by putting in a general search in case people want to see talks by particular companies (or on specific topics, for that matter) so long as the information is input in Sched_
 
 - Mobile first! Consider how this scales up, though.
+
+***
 
 # January 22 - All Team
 
