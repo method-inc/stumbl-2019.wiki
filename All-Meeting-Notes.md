@@ -1,5 +1,26 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# May 15 - All Team
+
+- People update
+  - Tracy is leaving :(
+  - Andy is allocated to DSW engagement
+  - Drey is on board!
+  - Jacob is bench in early june
+  - Paul going 50% Synchrony in June
+- Back End
+  - Jacob is taking it
+  - Needs to handle 
+    - Add + Query User
+    - Add + Query Venues
+    - Update and Query Visited Venues for a user
+
+Front End
+
+- Map on mobile - Paul
+- Venue Detail - Visited State - Drey
+- Onboarding Screens - ?
+
 # May 1 - All Team
 
 - Lots of Dev! first phases of...
