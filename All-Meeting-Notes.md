@@ -1,5 +1,19 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# May 29 - All Team
+
+- Andy update - No pushes, off next 2 weeks
+- Mapbox stuff - Paul is very frustrated and making no progress
+  - Chris / Jacob will take a look too
+- Back End - No updates
+  - Chuck has admin rights on repo, but he says he's still on board
+
+- Available to Work
+  - Drey
+  - Jacob
+  - Chuck?  Reach out to him on monday
+
+
 # May 15 - All Team
 
 - People update
@@ -7,7 +21,7 @@
   - Andy is allocated to DSW engagement
   - Drey is on board!
   - Jacob is bench in early june
-  - Paul going 50% Synchrony in June
+  - Paul going 100% Synchrony in June
 - Back End
   - Jacob is taking it
   - Needs to handle 
