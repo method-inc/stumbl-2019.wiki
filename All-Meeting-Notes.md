@@ -1,5 +1,21 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# May 30 - Jacob + Paul - Creating Data Models
+
+Looking at the front end and creating data models that the UI will expect from the back end
+
+[Link to Data Models Spreadsheet](https://docs.google.com/spreadsheets/d/1Tbw3y8qkShYUTIDzPAFrbgG4Hs2baPpeYsdIOIGtSDY/edit?usp=sharing)
+
+- User
+- Venue
+- Prizes?
+
+Other notes
+
+- Will use Rails [Administrate](https://github.com/thoughtbot/administrate) to easily manipulate db (this thing's awesome 🎉)
+- Jacob used this [geofencing JS snippet](https://www.geodatasource.com/developers/javascript) on Northwoods app, should work for us
+
+
 # May 29 - All Team
 
 - Andy update - No pushes, off next 2 weeks
