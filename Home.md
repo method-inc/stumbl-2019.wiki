@@ -3,6 +3,7 @@ Welcome to the Stumbl-2019 wiki!
 ## Links
 - [🎨Designs](https://www.figma.com/file/SODvCflE383HZfaiLemsHIXZ/2019-DSW-Startup-Crawl?node-id=172%3A244)
 - [🚀Heroku deployment](https://stumbl2019.herokuapp.com/)
+- [Data Models](https://docs.google.com/spreadsheets/d/1Tbw3y8qkShYUTIDzPAFrbgG4Hs2baPpeYsdIOIGtSDY/edit?usp=sharing)
 - [DSW Stumble 2017](https://stmbl.herokuapp.com/)
 - [Denver Startup Week](https://www.denverstartupweek.org/)
 
