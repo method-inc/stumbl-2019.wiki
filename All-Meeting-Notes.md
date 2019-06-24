@@ -1,5 +1,15 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# June 24 - Chuck - API
+
+Status
+- Location
+- Ability to check in (still working on validation)
+- Insert an address - Google geolocation services API injects the coordinates for us
+- Need to get with ben to build a UI for the venue managers to manage their location
+ 
+
+
 # May 30 - Jacob + Paul - Creating Data Models
 
 Looking at the front end and creating data models that the UI will expect from the back end
