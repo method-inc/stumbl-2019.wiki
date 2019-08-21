@@ -1,5 +1,25 @@
 > `Top > Bottom` : `Recent > Oldest`
 
+# August 21 - All Team
+
+Past 2 weeks
+- Matt did some UI testing and added design issues to the repo
+- Chuck shared API env vars so we can tie up the UI to the API
+- DSW call - they shared that they have collected venue data, we should be able to just add this to our DB, so we don't need to do any coordinating with the venues
+  - Team Photos: https://drive.google.com/open?id=1SHOs4TVT2j8QygW4pIPYFqQ7N4dNUZPV
+  - Spreadsheet of Venues: https://docs.google.com/spreadsheets/d/1VDk7UT_V3tzQmiUyjLfmokj4StJwMwYhifBCEQJ8G6w/edit?usp=sharing
+
+Remaining work
+- Organize remaining task cards better
+- Complete Rewards page and intro page copy
+- Tie up API to APIService in the UI
+- Add password to login
+- Basic Signup email template, and make sure signup works via UI (still needs to be tied to API)
+
+Testing (once API is attached)
+- Test if geofence marks locations as visited (if it routes to "you discovered x" page, it works)
+
+
 # June 24 - Chuck - API
 
 Status
